@@ -57,6 +57,15 @@ var images=[{
     cat:"Tech",
 },
 ]
+function preloadImages() {
+    images.forEach(img => {
+        const image = new Image();
+        image.src = img.src;
+    });
+}
+
+
+preloadImages();
 function filterCards() {
     let searchValue = searchInput.value.toLowerCase();
 
